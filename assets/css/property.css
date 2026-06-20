@@ -1,0 +1,43 @@
+/* property.css */
+
+/* Hero */
+.property-hero {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+}
+
+.property-hero .hero-title {
+  font-size: 3rem;
+}
+
+.property-gallery img {
+  border-radius: 4px;
+}
+
+.property-info {
+  border-radius: 6px;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.7);
+}
+
+.property-description .check-list li {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.property-market .glass-card {
+  border-radius: 6px;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.7);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .property-hero .hero-title { font-size: 2rem; }
+  .property-gallery .col-md-4, .property-gallery .col-md-8 { flex: 0 0 100%; max-width: 100%; }
+}

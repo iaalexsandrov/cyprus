@@ -1,0 +1,66 @@
+/* --- Reset / Normalize --- */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #F9F9F7;
+    color: #1A1A1A;
+    overflow-x: hidden;
+    cursor: none; /* кастомный курсор */
+}
+
+/* --- Colors --- */
+:root {
+    --color-ivory: #F9F9F7;
+    --color-charcoal: #1A1A1A;
+    --color-gold: #C5A059;
+    --color-gold-hover: #b08d4b;
+    --color-white: #fff;
+    --color-muted: #6c757d;
+}
+
+/* --- Base grid & spacing --- */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+
+.col, .col-md-4, .col-lg-6, .col-lg-4 {
+    padding: 0 15px;
+    flex: 1;
+}
+
+/* --- Links --- */
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+/* Disable default cursor on touch devices */
+@media (hover: none) and (pointer: coarse) {
+    .cursor-dot, .cursor-circle { display: none; }
+    body { cursor: auto; }
+}

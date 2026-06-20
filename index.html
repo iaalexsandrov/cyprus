@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyprusFamily | Инвестиционный бутик</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon_cyprusfamily.ico" type="image/x-icon" sizes="32x32">
+  <link rel="icon" href="favicon_cyprusfamily.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="favicon_cyprusfamily.png">
+
+  <!-- Modular CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+<!--   <link rel="stylesheet" href="assets/css/foundation.css">
+  <link rel="stylesheet" href="assets/css/typography.css">
+  <link rel="stylesheet" href="assets/css/buttons.css">
+  <link rel="stylesheet" href="assets/css/cards.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css"> -->
+</head>
+<body class="cf-theme">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-circle" id="cursorCircle"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top gp-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img src="logo_second.png" alt="CyprusFamily">Инвестиционный бутик Северный Кипр</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#collections">Коллекции</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#market">Аналитика</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#crypto">Крипто-сделки</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="#contact" class="btn btn-outline-gold hover-scale">Консультация</a>
+                    </li>
+                    <li class="nav-item ms-3 d-none d-lg-block">
+                        <span class="lang-switch active">RU</span> / <span class="lang-switch">EN</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Block 1: Hero Section -->
+    <header class="hero-section d-flex align-items-center justify-content-center">
+        <!-- Video Background (WP: Custom Field 'hero_video_url') -->
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="https://assets.mixkit.co/videos/9277/9277-720.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        
+        <div class="container text-center hero-content position-relative z-2">
+            <h1 class="hero-title mb-4 fade-in-up delay-1">Ваше приватное наследие <br> на Средиземном море</h1>
+            <p class="hero-desc mb-5 fade-in-up delay-2">Инвестиции в недвижимость Северного Кипра, юридический консалтинг, расчеты и в криптовалюте</p>
+            
+            <div class="d-flex justify-content-center gap-3 fade-in-up delay-3">
+                <a href="#" class="btn btn-gold btn-lg" data-cursor="hover">Запросить меморандум</a>
+                <a href="#collections" class="btn btn-outline-light btn-lg" data-cursor="view">Смотреть коллекции</a>
+            </div>
+        </div>
+    </header>
+
+   <!-- Секция УТП -->
+    <section class="py-5 bg-ivory">
+        <div class="container py-5 text-center">
+            <div class="row g-4">
+                <div class="col-md-4 animate__animated animate__fadeInUp">
+                    <i class="bi bi-shield-check display-4 text-gold"></i>
+                    <h3 class="mt-3">Безопасность</h3>
+                    <p class="text-muted">Юридическое сопровождение и ВНЖ за 21 день до 5 лет</p>
+                </div>
+                <div class="col-md-4 animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+                    <i class="bi bi-currency-bitcoin display-4 text-gold"></i>
+                    <h3 class="mt-3">Криптовалюта</h3>
+                    <p class="text-muted">Оплата сделок в USDT и BTC без банковских задержек</p>
+                </div>
+                <div class="col-md-4 animate__animated animate__fadeInUp" style="animation-delay: 0.4s;">
+                    <i class="bi bi-graph-up-arrow display-4 text-gold"></i>
+                    <h3 class="mt-3">Капитализация</h3>
+                    <p class="text-muted">Рост стоимости объектов до 15% в год</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 2: Market Insight & Social Proof -->
+    <section id="market" class="section-padding bg-ivory">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <h2 class="section-title mb-4">Вложения в недвижимость Северного Кипра</h2>
+                    <p class="text-muted mb-4">Динамика рынка Северного Кипра демонстрирует устойчивый рост капитализации активов в премиальном сегменте.</p>
+                    
+                    <!-- Stats Grid -->
+                    <div class="row g-4">
+                        <div class="col-6">
+                            <div class="stat-card glass-card px-3">
+                                <h3 class="text-gold display-5">10%</h3>
+                                <p class="small text-uppercase">Годовой рост цен</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-card glass-card px-3">
+                                <h3 class="text-gold display-5">8-16%</h3>
+                                <p class="small text-uppercase">ROI в валюте</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 offset-lg-1">
+                    <!-- Bootstrap Carousel for Case Studies -->
+                    <div id="caseStudyCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner glass-card p-4 p-md-5">
+                            <!-- Case 1 (WP Loop) -->
+                            <div class="carousel-item active">
+                                <span class="badge bg-gold mb-3">Case Study</span>
+                                <h4 class="serif-font mb-3">Объект в Искеле</h4>
+                                <ul class="list-unstyled mb-4">
+                                    <li class="d-flex justify-content-between border-bottom py-2">
+                                        <span>Вход (2023):</span> <strong>£200,000</strong>
+                                    </li>
+                                    <li class="d-flex justify-content-between border-bottom py-2">
+                                        <span>Выход (18 мес):</span> <strong>£270,000</strong>
+                                    </li>
+                                    <li class="d-flex justify-content-between py-2">
+                                        <span>Стратегия:</span> <span class="text-gold">Перепродажа</span>
+                                    </li>
+                                </ul>
+                                <a href="#" class="link-arrow">Подробнее о стратегии <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                            <!-- Case 2 -->
+                            <div class="carousel-item">
+                                <span class="badge bg-gold mb-3">Case Study</span>
+                                <h4 class="serif-font mb-3">Вилла в Кирении</h4>
+                                <ul class="list-unstyled mb-4">
+                                    <li class="d-flex justify-content-between border-bottom py-2">
+                                        <span>Инвестиция:</span> <strong>£450,000</strong>
+                                    </li>
+                                    <li class="d-flex justify-content-between border-bottom py-2">
+                                        <span>Аренда/год:</span> <strong>£45,000</strong>
+                                    </li>
+                                    <li class="d-flex justify-content-between py-2">
+                                        <span>Стратегия:</span> <span class="text-gold">Пассивный доход</span>
+                                    </li>
+                                </ul>
+                                <a href="#" class="link-arrow">Подробнее о стратегии <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="mt-3 text-end">
+                            <button class="btn btn-sm btn-outline-dark me-2" type="button" data-bs-target="#caseStudyCarousel" data-bs-slide="prev"><i class="bi bi-arrow-left"></i></button>
+                            <button class="btn btn-sm btn-outline-dark" type="button" data-bs-target="#caseStudyCarousel" data-bs-slide="next"><i class="bi bi-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 3: Curated Collections -->
+    <section id="collections" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Кураторские коллекции</h2>
+            
+            <div class="tab-content" id="collection-tabContent">
+                <!-- Tab 1: Yield -->
+                <div class="tab-pane fade show active" id="yield" role="tabpanel">
+                    <div class="row g-4">
+                        <!-- WP Loop Start -->
+                        <div class="col-md-4">
+                            <div class="property-card" data-cursor="view" data-bs-target="#beach">
+                                <div class="img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1920&q=80" alt="Villa" class="img-fluid">
+                                    <div class="price-tag">£350,000</div>
+                                </div>
+                                <div class="card-body mt-3">
+                                    <h4 class="card-title serif-font">Esentepe Golf Resort</h4>
+                                    <p class="card-text text-muted">ROI: 9% | Апартаменты</p>
+                                    <div class="btc-price text-gold small"><i class="bi bi-currency-bitcoin"></i> <span data-price-gbp="350000">Loading...</span></div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- More items... -->
+                        <div class="col-md-4">
+                            <div class="property-card" data-cursor="view">
+                                <div class="img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="Villa" class="img-fluid">
+                                    <div class="price-tag">£210,000</div>
+                                </div>
+                                <div class="card-body mt-3">
+                                    <h4 class="card-title serif-font">Long Beach Residence</h4>
+                                    <p class="card-text text-muted">ROI: 8.5% | Студии</p>
+                                    <div class="btc-price text-gold small"><i class="bi bi-currency-bitcoin"></i> <span data-price-gbp="210000">Loading...</span></div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- More items... -->
+                        <div class="col-md-4">
+                            <div class="property-card" data-cursor="view">
+                                <div class="img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1920&q=80" alt="Villa" class="img-fluid">
+                                    <div class="price-tag">£140,000</div>
+                                </div>
+                                <div class="card-body mt-3">
+                                    <h4 class="card-title serif-font">Esentepe Emperia</h4>
+                                    <p class="card-text text-muted">ROI: 8% | Апартаменты</p>
+                                    <div class="btc-price text-gold small"><i class="bi bi-currency-bitcoin"></i> <span data-price-gbp="140000">Loading...</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Other tabs would have similar structure -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 4: Off-Market Deals -->
+    <section class="section-padding bg-dark text-white position-relative overflow-hidden">
+        <div class="container position-relative z-2">
+            <div class="row align-items-center">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h2 class="section-title text-white mb-3">Off-Market Deals</h2>
+                    <p class="text-white-50 mb-4">Закрытые продажи. Объекты с дисконтом до 20%, недоступные в общем каталоге.</p>
+                    <a href="#" class="btn btn-gold">Пройти верификацию</a>
+                </div>
+                <div class="col-lg-8">
+                    <div class="row g-3 blur-container">
+                        <!-- Blurred Cards -->
+                        <div class="col-md-6">
+                            <div class="off-market-card blurred">
+                                <div class="lock-icon"><i class="bi bi-lock-fill"></i></div>
+                                <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=600&q=80" alt="Hidden">
+                                <div class="blur-info">
+                                    <h5>Private Villa #402</h5>
+                                    <p>Цена по запросу</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="off-market-card blurred">
+                                <div class="lock-icon"><i class="bi bi-lock-fill"></i></div>
+                                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80" alt="Hidden">
+                                <div class="blur-info">
+                                    <h5>Penthouse Collection</h5>
+                                    <p>Только для партнеров</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Crypto Section -->
+    <section id="crypto" class="py-5 bg-dark text-white text-center">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 mb-4 font-serif">Цифровые активы — реальный комфорт</h2>
+                    <p class="lead mb-5 text-secondary">Более 500 объектов недвижимости уже доступны. Мы стерли границы между традиционным рынком и блокчейном</p>
+                    <button class="btn btn-gold btn-lg px-5 text-white">Получить крипто-гайд</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 5: Crypto & Tech -->
+    <section id="crypto" class="section-padding bg-ivory">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2">
+                    <div class="crypto-widget glass-card p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <div class="d-flex align-items-center">
+                                <div class="btc-icon bg-gold text-white rounded-circle p-2 me-3">
+                                    <i class="bi bi-currency-bitcoin fs-4"></i>
+                                </div>
+                                <div>
+                                    <h5 class="m-0 serif-font">Bitcoin</h5>
+                                    <small class="text-muted">Live Market Data</small>
+                                </div>
+                            </div>
+                            <div class="text-end">
+                                <h4 class="m-0" id="btc-live-price">$98,450.00</h4>
+                                <small class="text-success"><i class="bi bi-arrow-up"></i> 2.4%</small>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="info-row d-flex justify-content-between mb-2">
+                            <span>Скорость сделки:</span>
+                            <strong>~24 часа</strong>
+                        </div>
+                        <div class="info-row d-flex justify-content-between mb-4">
+                            <span>Комиссия сети:</span>
+                            <strong>&lt; $10</strong>
+                        </div>
+                        <a href="#" class="btn btn-outline-dark w-100">Получить условия оплаты</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1 mb-4 mb-lg-0">
+                    <h2 class="section-title mb-3">Инвестиции без границ</h2>
+                    <p class="mb-4">Полная поддержка крипто-платежей (BTC, USDT, ETH). Легальное оформление права собственности через лицензированных юристов.</p>
+                    <ul class="list-unstyled check-list">
+                        <li><i class="bi bi-check-circle-fill text-gold me-2"></i> 100% конфиденциальность сделки</li>
+                        <li><i class="bi bi-check-circle-fill text-gold me-2"></i> Отсутствие банковских комиссий за SWIFT</li>
+                        <li><i class="bi bi-check-circle-fill text-gold me-2"></i> Мгновенная фиксация курса</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pb-2">
+        <div class="container section-padding">
+            <div class="row align-items-baseline">
+                <div class="col-md-4 mb-4">
+                    <h3 class="serif-font mb-3"><img class="second_brand" src="logo_second.png" alt="logo">Cyprus<span class="text-gold">Family</span></h3>
+                    <p class="text-white-50 small">Инвестиционный бутик недвижимости на Северном Кипре. Мы превращаем квадратные метры в ликвидный актив.</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5 class="mb-3 text-gold fs-6">Навигация</h5>
+                    <ul class="list-unstyled small text-white-50">
+                        <li class="nav-item"><a class="nav-link" href="#" class="text-decoration-none text-muted">Ознакомительный тур</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#" class="text-decoration-none text-muted">ВНЖ и Налоги</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#" class="text-decoration-none text-muted">Крипто-платежи</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3 text-gold fs-6">Контакты</h5>
+                    <ul class="list-unstyled small text-white-50">
+                        <li>Kyrenia, Northern Cyprus</li>
+                        <li>+90 533 880 58 90</li>
+                        <li>invest@cyprusfamily.com</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <a href="#" class="btn btn-gold w-100 mb-3">Обсудить стратегию</a>
+                </div>
+            </div>
+        </div>
+        <div class="container border-top border-secondary pt-3 text-center">
+            <p class="small text-white-50">© 2026 CyprusFamily. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Tab Bar (Visible only on mobile) -->
+    <div class="mobile-tab-bar d-md-none">
+        <div class="container h-100 d-flex justify-content-between align-items-center">
+            <a href="https://wa.me/..." class="tab-item">
+                <i class="bi bi-whatsapp"></i>
+                <span>WhatsApp</span>
+            </a>
+            <a href="tel:+" class="tab-item">
+                <i class="bi bi-telephone"></i>
+                <span>Позвонить</span>
+            </a>
+            <a href="#" class="tab-item text-gold">
+                <i class="bi bi-star"></i>
+                <span>Избранное</span>
+            </a>
+            <a href="#" class="tab-item" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list"></i>
+                <span>Меню</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+    <!-- server 
+    <script type="module" src="assets/js/main.js"></script>
+    -->
+</body>
+</html>

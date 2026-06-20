@@ -1,0 +1,34 @@
+/* --- Base Button --- */
+.btn {
+    border-radius: 0;
+    padding: 12px 30px;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    transition: all 0.4s ease;
+}
+
+/* Primary Gold */
+.btn-gold {
+    background-color: var(--color-gold);
+    color: var(--color-white);
+    border: 1px solid var(--color-gold);
+}
+.btn-gold:hover {
+    background-color: var(--color-gold-hover);
+    border-color: var(--color-gold-hover);
+    color: var(--color-white);
+}
+
+/* Outline Gold */
+.btn-outline-gold {
+    border: 1px solid var(--color-gold);
+    color: var(--color-gold);
+}
+.btn-outline-gold:hover {
+    background-color: var(--color-gold);
+    color: var(--color-white);
+}
+
+/* Sizes */
+.btn-lg { font-size: 1rem; padding: 14px 36px; }
+.btn-sm { font-size: 0.8rem; padding: 8px 20px; }

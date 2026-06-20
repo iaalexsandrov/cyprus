@@ -1,0 +1,306 @@
+/* --- Variables & Identity --- */
+:root {
+    --color-ivory: #F9F9F7;
+    --color-charcoal: #1A1A1A;
+    --color-gold: #C5A059;
+    --color-gold-hover: #b08d4b;
+    --font-sans: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    cursor: none; /* Hide default cursor for custom one */
+}
+
+/* --- Typography --- */
+h1, h2, h3, h4, h5, .serif-font {
+    font-family: var(--font-serif);
+    font-weight: 400;
+}
+
+.text-gold { color: var(--color-gold) !important; }
+.bg-ivory { background-color: var(--color-ivory); }
+.bg-gold { background-color: var(--color-gold); }
+
+/* --- Custom Cursor --- */
+.cursor-dot,
+.cursor-circle {
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    z-index: 9999;
+    pointer-events: none;
+}
+.cursor-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-gold);
+}
+.cursor-circle {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--color-charcoal);
+    transition: width 0.3s, height 0.3s, background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: transparent;
+}
+/* Cursor Hover States */
+body.hovering-link .cursor-circle {
+    width: 60px;
+    height: 60px;
+    background-color: rgba(197, 160, 89, 0.2);
+    border-color: transparent;
+}
+body.hovering-view .cursor-circle {
+    width: 80px;
+    height: 80px;
+    background-color: var(--color-gold);
+    color: #fff;
+    content: "VIEW"; /* Handled by JS mostly, but style is here */
+}
+
+/* --- Buttons --- */
+.btn {
+    border-radius: 0; /* Square elegant corners */
+    padding: 12px 30px;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    transition: all 0.4s ease;
+}
+.btn-gold {
+    background-color: var(--color-gold);
+    color: #fff;
+    border: 1px solid var(--color-gold);
+}
+.btn-gold:hover {
+    background-color: var(--color-gold-hover);
+    border-color: var(--color-gold-hover);
+    color: #fff;
+}
+.btn-outline-gold {
+    border: 1px solid var(--color-gold);
+    color: var(--color-gold);
+}
+.btn-outline-gold:hover {
+    background-color: var(--color-gold);
+    color: #fff;
+}
+/* Навигация */
+.navbar-brand img {
+    max-width: 160px;
+    transition: all 0.4s ease;
+}
+
+.navbar-brand:hover #Island_Outline path {
+    stroke: #D4AF37; /* Более яркое золото при наведении */
+    stroke-width: 2px;
+    filter: drop-shadow(0 0 5px rgba(197, 160, 89, 0.4));
+}
+
+.navbar-brand:hover text {
+    letter-spacing: 0.2em; /* Легкая анимация букв */
+    transition: all 0.4s ease;
+}
+.navbar {
+    padding: 20px 0;
+    transition: all 0.4s ease;
+}
+.align-items-baseline{
+    align-items: baseline;
+}
+.align-items-center{
+    align-items: center;
+}
+/* --- Hero Section --- */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+.hero-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    object-fit: cover;
+}
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(26, 26, 26, 0.4); /* Dark overlay */
+    z-index: 1;
+}
+.hero-content {
+    color: #fff;
+}
+.hero-title {
+    font-size: 3.5rem;
+    line-height: 1.2;
+}
+@media (max-width: 768px) {
+    .hero-title { font-size: 2.2rem; }
+}
+
+/* --- Glassmorphism Cards --- */
+.glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px; /* Minimal radius */
+}
+
+/* --- Section Padding --- */
+.section-padding {
+    padding: 80px 0;
+}
+
+/* --- Collections (Cards) --- */
+.property-card {
+    border: none;
+    background: transparent;
+    transition: transform 0.4s ease;
+}
+.property-card:hover {
+    transform: scale(1.02);
+}
+.property-card .img-wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4/3;
+}
+.property-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+.property-card:hover img {
+    transform: scale(1.1);
+}
+.price-tag {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: var(--color-charcoal);
+    color: #fff;
+    padding: 8px 16px;
+    font-family: var(--font-serif);
+}
+
+/* --- Tabs --- */
+.custom-tabs .nav-link {
+    color: var(--color-charcoal);
+    border-radius: 0;
+    margin: 0 10px;
+    border-bottom: 2px solid transparent;
+}
+.custom-tabs .nav-link.active {
+    background: transparent;
+    color: var(--color-gold);
+    border-bottom: 2px solid var(--color-gold);
+}
+
+/* --- Off-Market Blur --- */
+#market {
+    background: url(https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=80);
+}
+.off-market-card {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16/9;
+}
+.off-market-card.blurred img {
+    filter: blur(15px);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.off-market-card .lock-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    font-size: 3rem;
+    color: var(--color-gold);
+}
+.off-market-card .blur-info {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 2;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+/* --- Mobile Bottom Tab Bar --- */
+.mobile-tab-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    height: 60px;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+    z-index: 1000;
+}
+.tab-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--color-charcoal);
+    text-decoration: none;
+    font-size: 0.7rem;
+    width: 25%;
+}
+.tab-item i {
+    font-size: 1.2rem;
+    margin-bottom: 2px;
+}
+
+/* --- Animations --- */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s forwards;
+}
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
+.delay-3 { animation-delay: 0.6s; }
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Disable Custom Cursor on Touch Devices */
+@media (hover: none) and (pointer: coarse) {
+    .cursor-dot, .cursor-circle { display: none; }
+    body { cursor: auto; }
+}
+.carousel-item a.link-arrow {
+    color: var(--color-gold) !important;
+}
+footer h3.serif-font img.second_brand {
+    max-width: 100px;
+    height: auto;
+}

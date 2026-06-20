@@ -1,0 +1,31 @@
+/* --- Navbar --- */
+.navbar { padding: 20px 0; transition: all 0.4s ease; }
+.navbar-brand img { max-width: 160px; transition: all 0.4s ease; }
+.navbar-toggler { border: none; }
+
+/* Sticky on scroll */
+.navbar.bg-white.shadow-sm { background-color: var(--color-white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+
+/* --- Hero Section --- */
+.hero-section { position: relative; height: 100vh; width: 100%; overflow: hidden; }
+.hero-video {
+    position: absolute; top:50%; left:50%;
+    min-width:100%; min-height:100%;
+    transform: translate(-50%, -50%);
+    z-index:0; object-fit: cover;
+}
+.hero-overlay {
+    position: absolute; top:0; left:0; width:100%; height:100%;
+    background: rgba(26,26,26,0.4); z-index:1;
+}
+.hero-content { position: relative; z-index:2; color: #fff; text-align: center; }
+
+/* Footer */
+footer { background-color: var(--color-charcoal); color: #fff; padding: 60px 0; font-size: 0.9rem; }
+footer a { color: var(--color-muted); }
+footer .text-gold { color: var(--color-gold); }
+
+/* Sections */
+.section-padding { padding: 80px 0; }
+.bg-ivory { background-color: var(--color-ivory); }
+.bg-dark { background-color: var(--color-charcoal); color: #fff; }
